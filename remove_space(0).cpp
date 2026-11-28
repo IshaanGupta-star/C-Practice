@@ -15,7 +15,6 @@ int main()
 {
 	char a[40];
 	scanf("%39[^\n]",a);
-	getchar();
 	remove(a);
 	printf("%s",a);
 	return 0;
